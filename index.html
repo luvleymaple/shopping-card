@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="app.css">
+    <style>
+        .image {
+            height: 300px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="header-box">
+        <h1><img src="https://media.tenor.com/ZKBDtqe2rkwAAAAj/flowers-cherryblossom-pink-gif-png-cute.gif" alt=""
+                style="width: 80px; height: 70px;"> ~ Petal Pals ~ <img
+                src="https://media.tenor.com/ZKBDtqe2rkwAAAAj/flowers-cherryblossom-pink-gif-png-cute.gif" alt=""
+                style="width: 80px; height: 70px;"></h1>
+        <h3>Flower Bouquets</h3>
+    </div>
+
+    <p style="font-size:17px; color: black; text-align: center; margin-top: 40px;">Hover over items to add into cart and
+        click checkout to fully purchase!</p>
+
+    <div class="toolbar justify-content-center">
+        <div class="container d-flex justify-content-center align-items-center py-2">
+            <div class="cart-summary d-flex align-items-center gap-2">
+                <i class="bi bi-cart4 text-secondary"></i>
+                <a href="cart.html" class="text-decoration-none text-dark fw-semibold" target="_blank">
+                    Cart items: <span id="count" class="badge bg-secondary">0</span> ,
+                    Total: $<span id="sum">0</span>
+                </a>
+            </div>
+
+            <div class="d-flex ms-3 gap-2">
+
+                <a href="cart.html">
+                    <button type="button" class="btn cart-btn">Check Out</button>
+                </a>
+
+                <button type="button" class="btn cart-btn2" id="clear-cart-btn">
+                    Clear Cart
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div class="container-fluid mt-5 products">
+        <div class="row justify-content-center media-box">
+            <div class="col-11 col-sm-5 col-lg-3 spacing mt-3">
+                <div class="card product">
+                    <div class="card-body container1">
+                        <img src="sunflower.png" alt="Avatar" class="image">
+                        <div class="overlay">
+                            <button class="btn text" data-id="1" data-price="20" data-title="Sunflowers">Add to
+                                cart</button>
+                        </div>
+                    </div>
+                    <div class="card-footer text-center">
+                        <h1>Sunflowers</h1>
+                        <h3>$20</h3>
+                    </div>
+                </div>
+            </div>
+            <div class="col-11 col-sm-5 col-lg-3 spacing mt-3">
+                <div class="card product">
+                    <div class="card-body container1">
+                        <img src="tulip.png" alt="Avatar" class="image">
+                        <div class="overlay">
+                            <button class="btn text" data-id="2" data-price="19" data-title="Tulips">Add to
+                                cart</button>
+                        </div>
+                    </div>
+                    <div class="card-footer text-center">
+                        <h1>Tulips</h1>
+                        <h3>19$</h3>
+                    </div>
+                </div>
+            </div>
+            <div class="col-11 col-sm-5 col-lg-3 spacing mt-3">
+                <div class="card product">
+                    <div class="card-body container1">
+                        <img src="lily.png" alt="Avatar" class="image">
+                        <div class="overlay">
+                            <button class="btn text" data-id="3" data-price="40" data-title="Lilies">Add to
+                                cart</button>
+                        </div>
+                    </div>
+                    <div class="card-footer text-center">
+                        <h1>Lilies</h1>
+                        <h3>40$</h3>
+                    </div>
+                </div>
+            </div>
+            <div class="col-11 col-sm-5 col-lg-3 spacing mt-3">
+                <div class="card product">
+                    <div class="card-body container1">
+                        <img src="lavender.png" alt="Avatar" class="image">
+                        <div class="overlay">
+                            <button class="btn text" data-id="4" data-price="32" data-title="Lavender">Add to
+                                cart</button>
+                        </div>
+                    </div>
+                    <div class="card-footer text-center">
+                        <h1>Lavender</h1>
+                        <h3>$32</h3>
+                    </div>
+                </div>
+            </div>
+            <div class="col-11 col-sm-5 col-lg-3 spacing mt-3">
+                <div class="card product">
+                    <div class="card-body container1">
+                        <img src="baby breath.png" alt="Avatar" class="image">
+                        <div class="overlay">
+                            <button class="btn text" data-id="5" data-price="20" data-title="Baby Breath">Add to
+                                cart</button>
+                        </div>
+                    </div>
+                    <div class="card-footer text-center">
+                        <h1>Baby Breath</h1>
+                        <h3>20$</h3>
+                    </div>
+                </div>
+            </div>
+            <div class="col-11 col-sm-5 col-lg-3 spacing mt-3">
+                <div class="card product">
+                    <div class="card-body container1">
+                        <img src="rose.png" alt="Avatar" class="image">
+                        <div class="overlay">
+                            <button class="btn text" data-id="6" data-price="25" data-title="Roses">Add to cart</button>
+                        </div>
+                    </div>
+                    <div class="card-footer text-center">
+                        <h1>Roses</h1>
+                        <h3>25$</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div style="margin-bottom: 100px;"></div>
+    <script src="app.js"></script>
+</body>
+
+</html>

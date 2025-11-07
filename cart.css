@@ -1,0 +1,35 @@
+#table-container {
+    margin: 20px;
+    margin-top: 15%;
+    text-align: center;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.107);
+    border-radius: 10px;
+    padding: 30px;
+
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    margin: auto;
+}
+
+thead {
+    background-color: rgb(247, 199, 199);
+}
+
+td {
+    padding: 5px;
+}
+
+#products_section .card {
+    width: 100%;
+    min-width: 260px;
+    max-width: 360px;
+    box-sizing: border-box;
+}
